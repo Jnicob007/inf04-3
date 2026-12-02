@@ -1,0 +1,7 @@
+Nazwa systemu operacyjnego: Windows 10 Pro
+Nazwy środowisk programistycznych:	aplikacja konsolowa: IntelliJ IDEA Community Edition 2024.3
+					aplikacja desktopowa: Android Studio
+
+Nazwy języków programownia: 		aplikacja konsolowa: Java
+					aplikacja desktopowa: Android + Java
+	
